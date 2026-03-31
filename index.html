@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duct Installation: Everything You Need to Know</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    .brand { color:#0ea5e9; }
+    .brand-bg { background:#0ea5e9; }
+    .brand-bg-dark { background:#0369a1; }
+  </style>
+  <meta name="description" content="Duct installation is a key part of any HVAC system, ensuring that heated or cooled air is properly distributed throughout your home or business. A well-designed duct system improves airflow, maintains consistent indoor temperatures, and helps your heating and cooling units operate efficiently." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Duct Installation: Everything You Need to Know" />
+  <meta property="og:description" content="Duct installation is a key part of any HVAC system, ensuring that heated or cooled air is properly distributed throughout your home or business. A well-designed duct system improves airflow, maintains consistent indoor temperatures, and helps your heating and cooling units operate efficiently." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://platinumhvacllc.com/" />
+  <meta property="og:image" content="https://platinumhvacllc.com/wp-content/uploads/2025/08/platinum-hvac-logo-1024x764.webp" />
+  <link rel="icon" href="https://platinumhvacllc.com/wp-content/uploads/2025/08/platinum-hvac-logo-1024x764.webp"/>
+  <style>
+    /* Simple fade-in */
+    .animate-fade { animation: fade 0.8s ease-out both; }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px);} to { opacity:1; transform: translateY(0);} }
+  </style>
+  
+  <!-- JSON-LD: LocalBusiness -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "Platinum HVAC LLC",
+  "image": "https://platinumhvacllc.com/",
+  "@id": "https://platinumhvacllc.com/",
+  "url": "https://platinumhvacllc.com/",
+  "telephone": "+1 406-671-8446",
+  "email": "angelo.platinumhvac@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1478 S 30th St W",
+    "addressLocality": "Billings",
+    "addressRegion": "MT",
+    "postalCode": "59102",
+    "addressCountry": "US"
+  },
+  "description": "Platinum HVAC is a trusted HVAC contractor in Billings, MT, providing reliable heating and cooling solutions for homeowners and businesses. We specialize in HVAC repair, furnace repair, and air conditioning repair, with 24/7 emergency services, AC installation, ductwork, and maintenance.",
+  "areaServed": {
+    "@type": "City",
+    "name": "Billings"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "sameAs": [
+    "https://www.facebook.com/people/Platinum-HVAC-LLC/100083490541308/",
+    "https://www.google.com/maps?cid=5826058073420248392"
+  ],
+  "priceRange": "$$",
+  "keywords": [
+    "Furnace repair billings MT",
+    "AC Installation",
+    "AC Maintenance",
+    "Heating Services",
+    "Air conditioning repair billings MT",
+    "HVAC repair billings",
+    "Duct Installation",
+    "Air Duct Cleaning",
+    "Boiler Service",
+    "Heat Pump Repair"
+  ]
+}
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <!-- Header -->
+  <header class="bg-white/90 backdrop-blur shadow-sm fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+      <span class="font-extrabold tracking-tight text-slate-900 text-xl">Platinum. <span class="brand">HVAC LLC</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 font-semibold">
+        <a href="#about" class="hover:text-sky-600">About</a>
+        <a href="#activities" class="hover:text-sky-600">Activities</a>
+        <a href="#why" class="hover:text-sky-600">Why Us</a>
+        <a href="#faq" class="hover:text-sky-600">FAQ</a>
+        <a href="#contact" class="hover:text-sky-600">Contact</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:+4066718446" class="brand-bg text-white font-bold py-2 px-4 rounded-full hover:brand-bg-dark transition">Call +4066718446</a>
+      </div>
+      <button class="md:hidden" id="menuBtn" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-slate-700"><path d="M3.75 5.25h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Z"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-100">
+      <nav class="px-4 py-3 grid gap-3 bg-white">
+        <a href="#about" class="py-2">About</a>
+        <a href="#activities" class="py-2">Activities</a>
+        <a href="#why" class="py-2">Why Us</a>
+        <a href="#faq" class="py-2">FAQ</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="pt-24 md:pt-28">
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-sky-900 via-sky-700 to-cyan-600"></div>
+      <div class="absolute inset-0 opacity-30" style="background-image: radial-gradient(circle at 20% 10%, rgba(255,255,255,.3) 0 20%, transparent 21%), radial-gradient(circle at 80% 60%, rgba(255,255,255,.25) 0 18%, transparent 19%);"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 text-center text-white">
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight animate-fade">Duct Installation: Everything You Need to Know</h1>
+        <p class="mt-4 text-lg md:text-xl max-w-3xl mx-auto opacity-95">Duct installation is a key part of any HVAC system, ensuring that heated or cooled air is properly distributed throughout your home or business.</p>
+        <div class="mt-8 flex items-center justify-center gap-4">
+          <a href="#activities" class="bg-white text-sky-700 font-bold py-3 px-6 rounded-full hover:bg-slate-100 transition">Explore Activities</a>
+        </div>
+        <div class="mt-6 text-sm opacity-90">Hours: 24 Hours</div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-10 brand">About Us</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div class="space-y-4 text-lg text-slate-600">
+            <p><strong>Platinum HVAC LLC</strong> At Platinum Heating and Cooling, we are committed to delivering reliable and high-quality HVAC solutions for homes and businesses in Billings MT. With years of experience in the industry, our team specializes in furnace repair, AC installation, AC maintenance, and complete heating services.</p>
+            <p>We focus on customer satisfaction by providing fast response times, honest pricing, and professional workmanship. Whether you need emergency furnace repair in Billings MT or a new air conditioning system, our skilled technicians ensure every job is done right the first time.</p>
+            <ul class="list-disc list-inside">
+              <li>Furnace repair billings MT</li>
+              <li>Platinum heating and cooling</li>
+              <li>AC Installation</li>
+            </ul>
+          </div>
+          <div class="relative">
+            <div class="absolute -inset-2 rounded-2xl bg-sky-100 -z-10"></div>
+            <img src="https://platinumhvacllc.com/wp-content/uploads/2025/08/Platinum-HVAC-Truck-e1756249200708.webp"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities / Services -->
+    <section id="activities" class="py-16 md:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">Air Types & Conditioning Billings MT</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card -->
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">Air Types Billings MT
+</h3>
+            <p class="text-slate-600">In Billings MT, different air types like central air, ductless mini-splits, and window units are used based on home size and comfort needs. Choosing the right system improves airflow, efficiency, and indoor comfort.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">Air Conditioning Billings MT
+</h3>
+            <p class="text-slate-600">Air conditioning in Billings MT is essential for staying cool during hot months. Proper installation and regular servicing ensure better performance, energy savings, and long-lasting comfort.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">AC Installation Billings MT
+</h3>
+            <p class="text-slate-600">AC installation in Billings MT should be handled by professionals to ensure correct setup and maximum efficiency. A well-installed system provides consistent cooling and reduces energy costs.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition text-center">
+            <h3 class="text-xl font-bold mb-2">AC Maintenance Billings MT
+</h3>
+            <p class="text-slate-600">AC maintenance in Billings MT helps prevent breakdowns and keeps your system running smoothly. Regular checkups improve efficiency, extend lifespan, and maintain indoor air quality.</p>
+          </div>
+        </div>
+        <div class="mt-10 text-center">
+          <a href="#contact" class="brand-bg text-white font-bold py-3 px-8 rounded-full hover:brand-bg-dark transition">Best Platinum Heating And Cooling</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">Why Choose Furnace Repair?</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-slate-50 rounded-2xl p-6 shadow">
+            <h4 class="font-bold text-lg mb-2">Furnace Repair Billings MT
+</h4>
+            <p class="text-slate-600">Furnace repair in Billings MT helps keep your home warm and safe during cold weather. Timely repairs improve efficiency, reduce energy costs, and prevent major breakdowns.</p>
+          </div>
+          <div class="bg-slate-50 rounded-2xl p-6 shadow">
+            <h4 class="font-bold text-lg mb-2">Platinum Heating and Cooling
+</h4>
+            <p class="text-slate-600">Platinum Heating and Cooling is known for reliable HVAC solutions, offering professional service and quick response for all heating and cooling needs.</p>
+          </div>
+          <div class="bg-slate-50 rounded-2xl p-6 shadow">
+            <h4 class="font-bold text-lg mb-2">AC Installation
+</h4>
+            <p class="text-slate-600">AC installation ensures your home stays cool and comfortable in summer. A properly installed system improves performance, energy efficiency, and long-term reliability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 md:py-24 bg-slate-50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-10 brand">Frequently Asked Questions</h2>
+        <div class="space-y-4">
+          <!-- Item -->
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <button class="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none faq-toggle">
+              <span>How much does furnace repair in Billings MT cost?
+</span>
+              <svg class="w-6 h-6 transform transition-transform duration-300 brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-content px-6 pb-4 hidden text-slate-600">Furnace repair in Billings MT typically costs between $100–$500, depending on the issue. Platinum Heating and Cooling offers reliable and affordable heating services.</div>
+          </div>
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <button class="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none faq-toggle">
+              <span>When should I schedule AC maintenance?
+</span>
+              <svg class="w-6 h-6 transform transition-transform duration-300 brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-content px-6 pb-4 hidden text-slate-600">AC maintenance should be scheduled at least once a year, ideally before summer. Platinum Heating & Cooling provides expert AC maintenance to keep your system efficient.</div>
+          </div>
+          <div class="bg-white rounded-xl shadow overflow-hidden">
+            <button class="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-semibold text-slate-700 hover:bg-slate-50 focus:outline-none faq-toggle">
+              <span>How long does AC installation take?
+</span>
+              <svg class="w-6 h-6 transform transition-transform duration-300 brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-content px-6 pb-4 hidden text-slate-600">AC installation usually takes 4–8 hours, depending on the system and home size. Platinum Heating and Cooling specializes in fast and professional AC installation services.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact + Map -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 brand">Contact Us</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-start">
+          <div>
+            <p class="text-lg text-slate-700 mb-4"><strong>Business Name:</strong> Platinum HVAC LLC</p>
+            <ul class="text-slate-700 text-lg space-y-2 mb-6">
+              <li><strong>Address:</strong> 1478 S 30th St W, Billings, MT 59102</li>
+              <li><strong>Phone:</strong> <a href="tel:+4066718446" class="text-sky-600 hover:underline">+4066718446</a></li>
+              <li><strong>Website:</strong> <a href="https://platinumhvacllc.com/" class="text-sky-600 hover:underline" target="_blank" rel="noopener">https://platinumhvacllc.com/</a></li>
+              <li><strong>Hours:</strong> 24 Hours</li>
+            </ul>
+            <div class="flex items-center gap-3">
+            </div>
+          </div>
+          <div>
+            <div class="rounded-2xl shadow overflow-hidden">
+              <!-- Provided Google Map iframe -->
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2784.4334710714957!2d-108.59222369999999!3d45.742455199999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xaa42c1e00af211fd%3A0x50da50f33302b548!2sPlatinum%20HVAC%20LLC!5e0!3m2!1sen!2s!4v1774881997225!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Searches / Keywords -->
+    <section class="py-16 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h3 class="text-2xl font-bold text-center mb-6 brand">Related Searches</h3>
+        <ul class="flex flex-wrap justify-center gap-2 text-slate-700">
+          <li class="px-3 py-1 rounded-full bg-white shadow">Furnace repair billings MT</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">Platinum heating and cooling</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">AC Installation</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">AC Maintenance</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">Heating Services</li>
+          <li class="px-3 py-1 rounded-full bg-white shadow">Platinum heating & cooling</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+      <p>&copy; <span id="year"></span> Platinum HVAC LLC' Flow — All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- FAQ Script & Mobile Menu -->
+  <script>
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('svg');
+        content.classList.toggle('hidden');
+        icon.classList.toggle('rotate-180');
+      });
+    });
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn) menuBtn.addEventListener('click', ()=> mobileMenu.classList.toggle('hidden'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
